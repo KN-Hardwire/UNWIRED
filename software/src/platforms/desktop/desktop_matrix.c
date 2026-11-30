@@ -9,17 +9,19 @@
  * docs/desktop_platform.md.
  */
 
-static PalMatrixResult make_result(PalStatus status, PalMatrixFailureEffect failure_effect) {
-    return (PalMatrixResult) {.status = status, .failure_effect = failure_effect};
+static PalMatrixResult make_result(PalStatus status,
+                                   PalMatrixFailureEffect failure_effect) {
+    return (PalMatrixResult){.status         = status,
+                             .failure_effect = failure_effect};
 }
 
 /* failure_effect is meaningful only when status != PAL_OK. */
 static PalMatrixResult make_success(void) {
-    return (PalMatrixResult) {.status = PAL_OK};
+    return (PalMatrixResult){.status = PAL_OK};
 }
 
 static bool port_is_mappable(PalPortNumber port) {
-    return ((uint32_t) port) < DESKTOP_MATRIX_PORT_COUNT;
+    return ((uint32_t)port) < DESKTOP_MATRIX_PORT_COUNT;
 }
 
 /* Per-connection validity, independent of the rest of the set. */
@@ -27,18 +29,23 @@ static bool connection_is_valid(PalMatrixConnection connection) {
     if (connection.source == connection.destination) {
         return false;
     }
-    return port_is_mappable(connection.source) && port_is_mappable(connection.destination);
+    return port_is_mappable(connection.source)
+           && port_is_mappable(connection.destination);
 }
 
 /* True when two records describe the same route, in either order. */
-static bool connections_are_equal(PalMatrixConnection first, PalMatrixConnection second) {
-    if (first.source == second.source && first.destination == second.destination) {
+static bool connections_are_equal(PalMatrixConnection first,
+                                  PalMatrixConnection second) {
+    if (first.source == second.source
+        && first.destination == second.destination) {
         return true;
     }
-    return first.source == second.destination && first.destination == second.source;
+    return first.source == second.destination
+           && first.destination == second.source;
 }
 
-static bool set_has_duplicates(const PalMatrixConnection* connections, uint32_t count) {
+static bool set_has_duplicates(const PalMatrixConnection* connections,
+                               uint32_t count) {
     for (uint32_t index = 1u; index < count; ++index) {
         for (uint32_t other = 0u; other < index; ++other) {
             if (connections_are_equal(connections[index], connections[other])) {
@@ -51,7 +58,9 @@ static bool set_has_duplicates(const PalMatrixConnection* connections, uint32_t 
 
 /* Full validation before any state change. Capacity is checked ahead of the
  * per-record scan so an unchecked count never walks the caller's array. */
-static PalMatrixResult validate_request(const DesktopMatrix* matrix, const PalMatrixConnection* connections, uint32_t count) {
+static PalMatrixResult validate_request(const DesktopMatrix* matrix,
+                                        const PalMatrixConnection* connections,
+                                        uint32_t count) {
     if (matrix == nullptr) {
         return make_result(PAL_INVALID_ARGUMENT, PAL_MATRIX_STATE_UNCHANGED);
     }
@@ -70,7 +79,8 @@ static PalMatrixResult validate_request(const DesktopMatrix* matrix, const PalMa
     }
     for (uint32_t index = 0u; index < count; ++index) {
         if (!connection_is_valid(connections[index])) {
-            return make_result(PAL_INVALID_ARGUMENT, PAL_MATRIX_STATE_UNCHANGED);
+            return make_result(PAL_INVALID_ARGUMENT,
+                               PAL_MATRIX_STATE_UNCHANGED);
         }
     }
     if (set_has_duplicates(connections, count)) {
@@ -81,14 +91,19 @@ static PalMatrixResult validate_request(const DesktopMatrix* matrix, const PalMa
 
 /* Copies the borrowed array; routes absent from it are removed. count is
  * bounded by capacity here, so the size calculation cannot overflow. */
-static void commit_request(DesktopMatrix* matrix, const PalMatrixConnection* connections, uint32_t count) {
+static void commit_request(DesktopMatrix* matrix,
+                           const PalMatrixConnection* connections,
+                           uint32_t count) {
     if (count > 0u) {
-        memcpy(matrix->connections, connections, ((size_t) count) * sizeof(PalMatrixConnection));
+        memcpy(matrix->connections, connections,
+               ((size_t)count) * sizeof(PalMatrixConnection));
     }
     matrix->connection_count = count;
 }
 
-static PalMatrixResult desktop_matrix_replace(void* context, const PalMatrixConnection* connections, uint32_t count) {
+static PalMatrixResult
+desktop_matrix_replace(void* context, const PalMatrixConnection* connections,
+                       uint32_t count) {
     DesktopMatrix* matrix = context;
 
     PalMatrixResult result = validate_request(matrix, connections, count);
@@ -105,11 +120,11 @@ void desktop_matrix_init(DesktopMatrix* matrix) {
         return;
     }
     matrix->connection_count = 0u;
-    matrix->initialized = true;
+    matrix->initialized      = true;
 }
 
 PalMatrix desktop_matrix_interface(DesktopMatrix* matrix) {
-    return (PalMatrix) {.context = matrix, .replace = desktop_matrix_replace};
+    return (PalMatrix){.context = matrix, .replace = desktop_matrix_replace};
 }
 
 uint32_t desktop_matrix_connection_count(const DesktopMatrix* matrix) {
@@ -119,20 +134,23 @@ uint32_t desktop_matrix_connection_count(const DesktopMatrix* matrix) {
     return matrix->connection_count;
 }
 
-const PalMatrixConnection* desktop_matrix_connections(const DesktopMatrix* matrix) {
+const PalMatrixConnection*
+desktop_matrix_connections(const DesktopMatrix* matrix) {
     if (matrix == nullptr) {
         return nullptr;
     }
     return matrix->connections;
 }
 
-bool desktop_matrix_is_connected(const DesktopMatrix* matrix, PalPortNumber source, PalPortNumber destination) {
+bool desktop_matrix_is_connected(const DesktopMatrix* matrix,
+                                 PalPortNumber source,
+                                 PalPortNumber destination) {
     if (matrix == nullptr) {
         return false;
     }
 
     PalMatrixConnection wanted = {
-        .source = source,
+        .source      = source,
         .destination = destination,
     };
 
