@@ -2,6 +2,6 @@
 #include <stdlib.h>
 
 int main(void) {
-	(void) printf("UNWIRED: running main\n");
-	return EXIT_SUCCESS;
+    (void)printf("UNWIRED: running main\n");
+    return EXIT_SUCCESS;
 }

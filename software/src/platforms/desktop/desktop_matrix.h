@@ -8,8 +8,8 @@
 
 /* Capacity is an implementation capability, so it lives here and not in
  * pal/matrix.h. Rationale for deriving it from Core: docs/desktop_platform.md. */
-constexpr uint32_t DESKTOP_MATRIX_PORT_COUNT       = CORE_MAX_PORTS;
-constexpr uint32_t DESKTOP_MATRIX_MAX_CONNECTIONS  = CORE_MAX_CONNECTIONS;
+constexpr uint32_t DESKTOP_MATRIX_PORT_COUNT      = CORE_MAX_PORTS;
+constexpr uint32_t DESKTOP_MATRIX_MAX_CONNECTIONS = CORE_MAX_CONNECTIONS;
 
 /* Platform-owned state; App and UI see only the PalMatrix table. */
 typedef struct {
@@ -26,7 +26,10 @@ PalMatrix desktop_matrix_interface(DesktopMatrix* matrix);
 
 /* Committed routing, for tests and simulator visualisation. Never mutates. */
 uint32_t desktop_matrix_connection_count(const DesktopMatrix* matrix);
-const PalMatrixConnection* desktop_matrix_connections(const DesktopMatrix* matrix);
-bool desktop_matrix_is_connected(const DesktopMatrix* matrix, PalPortNumber source, PalPortNumber destination);
+const PalMatrixConnection*
+desktop_matrix_connections(const DesktopMatrix* matrix);
+bool desktop_matrix_is_connected(const DesktopMatrix* matrix,
+                                 PalPortNumber source,
+                                 PalPortNumber destination);
 
 #endif

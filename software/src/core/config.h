@@ -7,7 +7,7 @@ typedef uint16_t CoreModuleId;
 typedef uint16_t CorePortId;
 
 typedef enum : uint8_t {
-    CORE_PORT_INPUT  = 0,
+    CORE_PORT_INPUT = 0,
     CORE_PORT_OUTPUT
 } CorePortDirection;
 

@@ -10,7 +10,7 @@
 static unsigned failures = 0u;
 
 static void check(const char* name, bool ok) {
-    (void) printf("%-54s %s\n", name, ok ? "pass" : "FAIL");
+    (void)printf("%-54s %s\n", name, ok ? "pass" : "FAIL");
     if (!ok) {
         ++failures;
     }
@@ -27,15 +27,17 @@ static const uint32_t baseline_count = 3u;
 
 static void commit_baseline(PalMatrix pal, DesktopMatrix* matrix) {
     PalMatrixResult result = pal.replace(pal.context, baseline, baseline_count);
-    check("baseline committed", result.status == PAL_OK && desktop_matrix_connection_count(matrix) == baseline_count);
+    check("baseline committed",
+          result.status == PAL_OK
+              && desktop_matrix_connection_count(matrix) == baseline_count);
     return;
 }
 
 static bool baseline_preserved(const DesktopMatrix* matrix) {
     return desktop_matrix_connection_count(matrix) == baseline_count
-        && desktop_matrix_is_connected(matrix, 1u, 2u)
-        && desktop_matrix_is_connected(matrix, 3u, 4u)
-        && desktop_matrix_is_connected(matrix, 5u, 63u);
+           && desktop_matrix_is_connected(matrix, 1u, 2u)
+           && desktop_matrix_is_connected(matrix, 3u, 4u)
+           && desktop_matrix_is_connected(matrix, 5u, 63u);
 }
 
 static void test_context(PalMatrix pal) {
@@ -44,12 +46,12 @@ static void test_context(PalMatrix pal) {
 
     DesktopMatrix uninitialized = {
         .connection_count = 99u,
-        .initialized = false,
+        .initialized      = false,
     };
     PalMatrix raw = desktop_matrix_interface(&uninitialized);
     check("uninitialized context -> INVALID_STATE",
           raw.replace(raw.context, nullptr, 0u).status == PAL_INVALID_STATE);
-    
+
     return;
 }
 
@@ -69,7 +71,8 @@ static void test_empty_set(PalMatrix pal, DesktopMatrix* matrix) {
     return;
 }
 
-static void test_rejections_preserve_routing(PalMatrix pal, DesktopMatrix* matrix) {
+static void test_rejections_preserve_routing(PalMatrix pal,
+                                             DesktopMatrix* matrix) {
     commit_baseline(pal, matrix);
 
     PalMatrixResult result = pal.replace(pal.context, nullptr, 2u);
@@ -112,12 +115,16 @@ static void test_rejections_preserve_routing(PalMatrix pal, DesktopMatrix* matri
 }
 
 /* Distinct unordered pairs; the port map provides far more than capacity. */
-static void fill_unique_pairs(PalMatrixConnection* connections, uint32_t count) {
+static void fill_unique_pairs(PalMatrixConnection* connections,
+                              uint32_t count) {
     uint32_t written = 0u;
-    for (uint32_t source = 0u; source < DESKTOP_MATRIX_PORT_COUNT && written < count; ++source) {
-        for (uint32_t destination = source + 1u; destination < DESKTOP_MATRIX_PORT_COUNT && written < count; ++destination) {
-            connections[written].source = (PalPortNumber) source;
-            connections[written].destination = (PalPortNumber) destination;
+    for (uint32_t source = 0u;
+         source < DESKTOP_MATRIX_PORT_COUNT && written < count; ++source) {
+        for (uint32_t destination = source + 1u;
+             destination < DESKTOP_MATRIX_PORT_COUNT && written < count;
+             ++destination) {
+            connections[written].source      = (PalPortNumber)source;
+            connections[written].destination = (PalPortNumber)destination;
             ++written;
         }
     }
@@ -131,8 +138,8 @@ static void test_capacity(PalMatrix pal, DesktopMatrix* matrix) {
     commit_baseline(pal, matrix);
 
     fill_unique_pairs(oversized, DESKTOP_MATRIX_MAX_CONNECTIONS + 1u);
-    PalMatrixResult result =
-        pal.replace(pal.context, oversized, DESKTOP_MATRIX_MAX_CONNECTIONS + 1u);
+    PalMatrixResult result = pal.replace(pal.context, oversized,
+                                         DESKTOP_MATRIX_MAX_CONNECTIONS + 1u);
     check("one over capacity -> UNSUPPORTED, UNCHANGED",
           result.status == PAL_UNSUPPORTED
               && result.failure_effect == PAL_MATRIX_STATE_UNCHANGED);
@@ -146,7 +153,8 @@ static void test_capacity(PalMatrix pal, DesktopMatrix* matrix) {
               && result.failure_effect == PAL_MATRIX_STATE_UNCHANGED);
     check("  routing preserved", baseline_preserved(matrix));
 
-    result = pal.replace(pal.context, oversized, DESKTOP_MATRIX_MAX_CONNECTIONS);
+    result =
+        pal.replace(pal.context, oversized, DESKTOP_MATRIX_MAX_CONNECTIONS);
     check("exactly capacity -> OK",
           result.status == PAL_OK
               && desktop_matrix_connection_count(matrix)
@@ -177,7 +185,7 @@ static void test_replacement(PalMatrix pal, DesktopMatrix* matrix) {
               && desktop_matrix_is_connected(matrix, 11u, 10u));
     check("an absent route is not reported",
           !desktop_matrix_is_connected(matrix, 10u, 12u));
-    
+
     return;
 }
 
@@ -188,7 +196,7 @@ static void test_accessors_reject_null(void) {
           desktop_matrix_connections(nullptr) == nullptr);
     check("is_connected(NULL, ...) == false",
           !desktop_matrix_is_connected(nullptr, 1u, 2u));
-    
+
     return;
 }
 
@@ -210,11 +218,11 @@ int main(void) {
     test_accessors_reject_null();
 
     if (failures > 0u) {
-        (void) printf("\n%u check(s) failed.\n", failures);
+        (void)printf("\n%u check(s) failed.\n", failures);
         return EXIT_FAILURE;
     }
 
-    (void) puts("\nAll checks passed.");
-    
+    (void)puts("\nAll checks passed.");
+
     return EXIT_SUCCESS;
 }
