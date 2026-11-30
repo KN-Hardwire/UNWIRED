@@ -50,3 +50,4 @@ layout, and keep the implementation consistent with them.
 - Match the surrounding C style and resolve compiler warnings introduced by changes.
 - Add or update tests for changes to domain logic and application behavior.
 - Run `make desktop` and `make test` before submitting changes.
+- Use the formatter utility `tools/format fix`
