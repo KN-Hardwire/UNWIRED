@@ -2,6 +2,7 @@
 #define UNWIRED_CORE_ROUTING_H
 
 #include "config.h"
+#include "core_limits.h"
 
 typedef struct {
     CorePortId source;

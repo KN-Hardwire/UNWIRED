@@ -1,6 +1,8 @@
 #ifndef UNWIRED_PAL_DISPLAY_H
 #define UNWIRED_PAL_DISPLAY_H
 
+#include <stdint.h>
+
 #include "status.h"
 
 /* Numeric RGB565: red 15..11, green 10..5, blue 4..0. */

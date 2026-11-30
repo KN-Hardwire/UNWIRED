@@ -1,6 +1,8 @@
 #ifndef UNWIRED_PAL_INPUT_H
 #define UNWIRED_PAL_INPUT_H
 
+#include <stdint.h>
+
 #include "status.h"
 
 typedef uint16_t PalControlId;

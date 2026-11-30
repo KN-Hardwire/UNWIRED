@@ -1,6 +1,8 @@
 #ifndef UNWIRED_PLATFORM_DESKTOP_MATRIX_H
 #define UNWIRED_PLATFORM_DESKTOP_MATRIX_H
 
+#include <stdint.h>
+
 #include "core/core_limits.h"
 #include "pal/matrix.h"
 

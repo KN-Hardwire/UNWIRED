@@ -1,6 +1,8 @@
 #ifndef UNWIRED_PAL_MATRIX_H
 #define UNWIRED_PAL_MATRIX_H
 
+#include <stdint.h>
+
 #include "status.h"
 
 /* Device-wide physical port number; not a Core type or matrix chip address. */
