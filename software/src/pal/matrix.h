@@ -34,7 +34,9 @@ typedef struct {
      * Implementations prevalidate known hardware limits before changing routes.
      * The array is borrowed until return; physical addressing stays in platform.
      */
-    PalMatrixResult (*replace)(void* context, const PalMatrixConnection* connections, uint32_t count);
+    PalMatrixResult (*replace)(void* context,
+                               const PalMatrixConnection* connections,
+                               uint32_t count);
 } PalMatrix;
 
 #endif

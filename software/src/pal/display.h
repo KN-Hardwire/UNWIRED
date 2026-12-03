@@ -37,10 +37,15 @@ typedef struct {
  */
 typedef struct {
     void* context;
-    PalStatus (*fill_rect)   (void* context, PalDisplayRect rect, PalColor color);
-    PalStatus (*draw_line)   (void* context, int32_t x0, int32_t y0, int32_t x1, int32_t y1, PalColor color);
-    PalStatus (*draw_text)   (void* context, int32_t x, int32_t y, const PalDisplayFont* font, PalColor color, const char* text, uint32_t length);
-    PalStatus (*write_pixels)(void* context, PalDisplayRect rect, const PalColor* pixels, uint32_t pixel_count, uint32_t stride_pixels);
+    PalStatus (*fill_rect)(void* context, PalDisplayRect rect, PalColor color);
+    PalStatus (*draw_line)(void* context, int32_t x0, int32_t y0, int32_t x1,
+                           int32_t y1, PalColor color);
+    PalStatus (*draw_text)(void* context, int32_t x, int32_t y,
+                           const PalDisplayFont* font, PalColor color,
+                           const char* text, uint32_t length);
+    PalStatus (*write_pixels)(void* context, PalDisplayRect rect,
+                              const PalColor* pixels, uint32_t pixel_count,
+                              uint32_t stride_pixels);
     uint16_t width;
     uint16_t height;
 } PalDisplay;

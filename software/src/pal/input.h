@@ -33,7 +33,7 @@ typedef struct {
 } PalInputEvent;
 
 typedef struct {
-    void *context;
+    void* context;
     /* Nonblocking FIFO poll. Writes event only on PAL_OK.
      * PAL_NO_EVENT means empty. Overflow is an event; its control/data are ignored.
      * See docs/pal_contracts.md for event and queue guarantees.
