@@ -14,6 +14,7 @@ if(UNWIRED_PLATFORM STREQUAL "desktop")
     # PAL implementations for this platform, excluding the entry point.
     set(UNWIRED_PLATFORM_SOURCES
         "${CMAKE_CURRENT_SOURCE_DIR}/src/platforms/desktop/desktop_matrix.c"
+        "${CMAKE_CURRENT_SOURCE_DIR}/src/platforms/desktop/desktop_storage.c"
     )
 
     if(NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/third_party/SDL/CMakeLists.txt")
@@ -63,8 +64,8 @@ target_compile_options(${UNWIRED_TARGET} PRIVATE ${UNWIRED_WARNING_OPTIONS})
 
 include(CTest)
 if(BUILD_TESTING)
-    # Tests compile the platform sources under test directly; no entry point,
-    # no SDL.
+    # Tests compile the platform sources under test directly, without the
+    # entry point. Only services that call SDL link it.
     add_executable(unwired-tests
 		tests/pal_matrix_desktop_test.c
 		src/platforms/desktop/desktop_matrix.c
@@ -73,4 +74,18 @@ if(BUILD_TESTING)
     target_compile_features(unwired-tests PRIVATE c_std_23)
     target_compile_options(unwired-tests PRIVATE ${UNWIRED_WARNING_OPTIONS})
     add_test(NAME pal-matrix-desktop COMMAND unwired-tests)
+
+    add_executable(unwired-storage-tests
+		tests/pal_storage_desktop_test.c
+		src/platforms/desktop/desktop_storage.c
+	)
+    target_include_directories(unwired-storage-tests PRIVATE src)
+    target_compile_features(unwired-storage-tests PRIVATE c_std_23)
+    target_compile_options(unwired-storage-tests PRIVATE ${UNWIRED_WARNING_OPTIONS})
+    target_link_libraries(unwired-storage-tests PRIVATE SDL3::SDL3)
+
+    # Storage root inside the build tree; the backend creates it on init.
+    add_test(NAME pal-storage-desktop
+        COMMAND unwired-storage-tests
+            "${CMAKE_CURRENT_BINARY_DIR}/pal_storage_desktop")
 endif()

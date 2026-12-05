@@ -33,5 +33,5 @@ firmware:
 
 test:
 	$(CMAKE) -S . -B $(BUILD_DIR)/tests -DUNWIRED_PLATFORM=desktop -DBUILD_TESTING=ON $(CMAKE_ARGS)
-	$(CMAKE) --build $(BUILD_DIR)/tests --target unwired-tests
+	$(CMAKE) --build $(BUILD_DIR)/tests --target unwired-tests unwired-storage-tests
 	cd $(BUILD_DIR)/tests && ctest --output-on-failure
