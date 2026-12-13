@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+case "$#:${1-}" in
+    1:check) set -- --dry-run --Werror ;;
+    1:fix)   set -- -i ;;
+    *) echo "Usage: $0 {check|fix}" >&2; exit 2 ;;
+esac
+
+cd "$(dirname "$0")"
+export PATH="$PATH:/opt/homebrew/opt/llvm/bin"
+exec find ../src ../tests -type f \( -name '*.c' -o -name '*.h' \) \
+    -exec clang-format -style=file "$@" {} +
