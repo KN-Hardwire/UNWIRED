@@ -8,7 +8,8 @@ documented below together with its reason.
 The desktop platform runs the simulator on a host machine. Its PAL
 implementations live in `src/platforms/desktop/`, one translation unit per
 service, named after the service it implements. SDL is used only by services
-that need host windowing, input or timing; the matrix needs none of them.
+that need host windowing, input, timing or file system operations that standard
+C cannot express; the matrix needs none of them.
 
 ## Matrix
 
@@ -109,3 +110,138 @@ need a home outside `src/pal/`, which holds contracts only.
 `tests/pal_matrix_desktop_test.c` holds the contract tests. It compiles
 `desktop_matrix.c` directly, without the entry point or SDL, and runs through
 CTest as `pal-matrix-desktop`.
+
+## Storage
+
+`desktop_storage.c` implements `PalStorage` as one file per object in a root
+directory on the host. Reads use standard C file I/O. SDL is used only for the
+three operations ISO C has no portable form of: creating directories, syncing a
+file to its device and replacing an existing file in one step. The platform
+entry point chooses the directory and calls `desktop_storage_init()` with it,
+then keeps the table from `desktop_storage_interface()` alive for as long as
+App holds `Pal`.
+
+### Root Directory
+
+`desktop_storage_init()` copies the root path into the context; it is borrowed
+only for the call. It creates the directory with `SDL_CreateDirectory()`,
+including any missing parents, so a first run on a clean host needs no setup.
+An existing directory is used as it is. The entry point still chooses the
+location.
+
+| Root | Result |
+| --- | --- |
+| Null context or null/empty root | `PAL_INVALID_ARGUMENT` |
+| Longer than `DESKTOP_STORAGE_ROOT_CAPACITY - 1` bytes | `PAL_UNSUPPORTED` |
+| Cannot be created, or names something other than a directory | `PAL_IO_ERROR` |
+
+The length is checked before anything is created, so a rejected root leaves the
+file system untouched.
+
+On failure the context stays uninitialised, so the table reports
+`PAL_INVALID_STATE` instead of using a partial path.
+
+### File Layout
+
+An object named `key` is stored at `<root>/key.bin`. The contract's key
+alphabet (`A-Z`, `a-z`, `0-9`, `_`, `-`) contains no separators or dots, so a
+key cannot leave the root directory and needs no escaping. A root that already
+ends in `/` does not get a second separator. `\` is not treated as a trailing
+separator because it is an ordinary file name character on POSIX hosts.
+
+The file holds the object's bytes exactly as written, with no header, so
+objects can be inspected with ordinary tools. While a write is in progress the
+new bytes live in `<root>/key.tmp`. Keys cannot contain `.`, so a staging file
+never collides with another key's object.
+
+### Limits
+
+| Value | Choice |
+| --- | --- |
+| `DESKTOP_STORAGE_ROOT_CAPACITY` | 512 bytes, including the terminator |
+| `DESKTOP_STORAGE_MAX_KEY_LENGTH` | 64 characters, excluding the terminator |
+| Object size | Contract maximum, `UINT32_MAX` bytes |
+
+Both capacities are fixed so the context and every path are built without heap
+allocation. 64 characters is ample for keys App chooses while keeping paths
+well within host limits. Keys are not derived from Core names, so the value is
+not tied to `CORE_NAME_CAPACITY`. A longer key made only of
+valid characters is a valid request beyond an implementation limit and returns
+`PAL_UNSUPPORTED`. The whole key is checked for invalid characters first, so a
+key that is both too long and malformed returns `PAL_INVALID_ARGUMENT`.
+
+The backend adds no object size limit of its own. A file larger than
+`UINT32_MAX` bytes, which only another program could have produced, is read as
+`PAL_UNSUPPORTED` with size zero.
+
+### Read
+
+Up to `capacity` bytes are read into the caller's buffer. If the file is
+longer, the rest is counted by reading it in fixed chunks rather than with
+`ftell()`, whose `long` result is 32 bits wide on some hosts. The total is then
+reported with `PAL_BUFFER_TOO_SMALL`. A size query with null data and zero
+capacity follows the same path.
+
+A missing file is told apart from other open failures by `errno == ENOENT`.
+ISO C does not require `fopen()` to set `errno`, but POSIX and the Windows C
+runtime both do; any other failure is `PAL_IO_ERROR`.
+
+### Write
+
+Writes replace the object atomically, which is stronger than the contract
+requires:
+
+1. The complete object is written to `<root>/key.tmp`.
+2. `SDL_FlushIO()` syncs it to the device (`fdatasync()` on POSIX,
+   `FlushFileBuffers()` on Windows), so the rename below can never expose a file
+   whose data has not reached the disk.
+3. `SDL_RenamePath()` moves it over `<root>/key.bin`. It uses `rename()` on
+   POSIX and `MoveFileExW()` with `MOVEFILE_REPLACE_EXISTING` on Windows, both
+   of which replace an existing file in one step. Standard C `rename()` is not
+   used because replacing an existing file with it is implementation-defined.
+
+A reader therefore sees either the previous object or the complete new one. On
+any failure the call returns `PAL_IO_ERROR`, removes the staging file and leaves
+the previous object, or its absence, unchanged.
+
+Power-loss durability is still not promised. The root directory is not synced
+after the rename, so on POSIX hosts a crash shortly after a successful write can
+bring back the previous object; it cannot produce a partial one. A staging file
+left by a crash is overwritten by the next write of that key.
+
+### Validation Order
+
+Both callbacks check, in order:
+
+1. `size` is non-null (read only); after this it is set to zero.
+2. Null context: `PAL_INVALID_ARGUMENT`.
+3. Context not initialised: `PAL_INVALID_STATE`.
+4. Null data with nonzero capacity or size: `PAL_INVALID_ARGUMENT`.
+5. Null, empty or malformed key: `PAL_INVALID_ARGUMENT`.
+6. Key longer than the limit: `PAL_UNSUPPORTED`.
+
+All argument validation finishes before any file is opened, so a rejected
+write never touches the file system.
+
+### Known Simplifications
+
+Keys are case-sensitive in the contract, but the default filesystems on Windows
+and macOS are not, so `Preset` and `preset` name the same file there. Windows
+also reserves device names such as `CON` and `NUL` even with an extension. The
+backend does not encode keys around either: App chooses the keys, and the
+simulator is not expected to need such pairs.
+
+Calls are serialized on the application thread, so the backend takes no file
+locks. Running two simulator instances on the same root is unsupported.
+
+### Tests
+
+`tests/pal_storage_desktop_test.c` holds the contract tests. It compiles
+`desktop_storage.c` directly, without the entry point, links SDL and runs
+through CTest as `pal-storage-desktop`. CTest passes a root directory under the
+build tree as its only argument, and init creates it. The tests use SDL to
+inspect the file system and to block a write by placing a directory where its
+staging file would go, which exercises the failure path of an atomic write.
+They never read a key before writing it in the same run, never write the keys
+they expect to be missing, and remove directories a check depends on first, so
+files left by earlier runs do not change the results.
