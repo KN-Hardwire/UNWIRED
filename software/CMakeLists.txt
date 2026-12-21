@@ -13,6 +13,7 @@ if(UNWIRED_PLATFORM STREQUAL "desktop")
 
     # PAL implementations for this platform, excluding the entry point.
     set(UNWIRED_PLATFORM_SOURCES
+        "${CMAKE_CURRENT_SOURCE_DIR}/src/platforms/desktop/desktop_display.c"
         "${CMAKE_CURRENT_SOURCE_DIR}/src/platforms/desktop/desktop_matrix.c"
         "${CMAKE_CURRENT_SOURCE_DIR}/src/platforms/desktop/desktop_storage.c"
     )
@@ -74,6 +75,15 @@ if(BUILD_TESTING)
     target_compile_features(unwired-tests PRIVATE c_std_23)
     target_compile_options(unwired-tests PRIVATE ${UNWIRED_WARNING_OPTIONS})
     add_test(NAME pal-matrix-desktop COMMAND unwired-tests)
+
+    add_executable(unwired-display-tests
+		tests/pal_display_desktop_test.c
+		src/platforms/desktop/desktop_display.c
+	)
+    target_include_directories(unwired-display-tests PRIVATE src)
+    target_compile_features(unwired-display-tests PRIVATE c_std_23)
+    target_compile_options(unwired-display-tests PRIVATE ${UNWIRED_WARNING_OPTIONS})
+    add_test(NAME pal-display-desktop COMMAND unwired-display-tests)
 
     add_executable(unwired-storage-tests
 		tests/pal_storage_desktop_test.c
