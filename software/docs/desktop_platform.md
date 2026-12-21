@@ -103,6 +103,112 @@ Lines are checked against a reference that walks every step with Bresenham's
 incremental error term. Clipped lines are checked against that reference for
 the unclipped line.
 
+## Input
+
+`desktop_input.c` implements `PalInput` on SDL keyboard, wheel and mouse
+events. It owns the host's event handling: `desktop_input_pump()` drains SDL's
+event queue, translates each event into the PAL queue and records quit
+requests. The entry point calls it once per loop iteration before
+`app_update()`, and ends the loop when `desktop_input_quit_requested()` is true.
+`desktop_input_handle_event()` translates a single event, which lets the tests
+feed events without a window.
+
+### Control Map
+
+The device's physical controls are not final, so the map follows the controls
+the shared UI needs: one encoder, select, back, a touch surface and the five
+programmable controls.
+
+| Control | Identifier | Event | Desktop source |
+| --- | --- | --- | --- |
+| Encoder | `DESKTOP_CONTROL_ENCODER` (0) | Rotated | Mouse wheel; Down/Right `+1`, Up/Left `-1` |
+| Select | `DESKTOP_CONTROL_SELECT` (1) | Button | Enter, keypad Enter, Space |
+| Back | `DESKTOP_CONTROL_BACK` (2) | Button | Escape, Backspace |
+| Touch | `DESKTOP_CONTROL_TOUCH` (3) | Touch | Primary mouse button |
+| Programmable 1–5 | `DESKTOP_CONTROL_PROGRAMMABLE_FIRST` (4) + 0–4 | Value | Keys 1–5 raise, Shift + 1–5 lower |
+
+Keys are matched by scancode, so the bindings stay in the same physical place
+on any keyboard layout. A key bound to more than one control is not supported.
+
+### Encoder
+
+Each whole wheel tick, as SDL accumulates it in `integer_y`, is one detent.
+Scrolling toward the user turns clockwise, the same direction as Down, so the
+wheel and arrow keys move a list selection the same way. Flipped ("natural")
+scrolling is normalized first. Arrow keys report a detent per press and per
+auto-repeat, as a quickly turned knob would. Neither source keeps a partial
+step, so the reset baseline needs no state.
+
+### Programmable Values
+
+Values start at 0 and move by `DESKTOP_INPUT_VALUE_STEP` (4096) per press,
+clamped to 0–65535. A press that cannot change the value reports nothing. Init
+queues one value event per control as their first sampling.
+
+### Buttons
+
+Auto-repeat is ignored because UI owns repeats. A release without a tracked
+press, such as a key held down while the window gained focus, is ignored.
+
+### Touch
+
+Window coordinates are converted with `SDL_RenderCoordinatesFromWindow()` on
+the renderer given to `desktop_input_init()`. With logical presentation on that
+renderer, window scaling and letterboxing are handled there. A null renderer
+means one window pixel is one display pixel. Positions are floored to whole
+pixels. Motion that stays within one pixel is dropped.
+
+Mouse capture during a gesture relies on SDL's automatic capture while a
+button is held (`SDL_HINT_MOUSE_AUTO_CAPTURE`, on by default). If the mouse
+leaves the window while the window is not captured, the gesture is cancelled.
+Losing focus also cancels. A press outside the display suppresses touch until
+release, so dragging onto the display does not start a gesture. When focus
+returns with the primary button up, a release missed while unfocused no longer
+suppresses touch.
+
+### Queue and Reset
+
+| Value | Choice |
+| --- | --- |
+| `DESKTOP_INPUT_QUEUE_CAPACITY` | 64 events |
+
+Events are pushed as SDL delivers them, so at 64 the queue overflows only if
+App stops polling for many frames. Consecutive touch moves, and consecutive
+values of one control, replace the newest queued event. Only the newest event
+is considered, so nothing is coalesced across another event. Rotations are not
+coalesced because the contract permits it only for absolute values and moves.
+
+An event that does not fit starts the reset sequence from the contract. The
+queue is discarded, then come the marker, one value event per programmable
+control, release gating for held buttons and touch suppression. The queue
+always has room for the marker and the values. The backend never returns
+`PAL_IO_ERROR`, so the I/O recovery path must be exercised by a substituted PAL
+implementation in tests.
+
+### Validation Order
+
+`poll` checks, in order:
+
+1. Null context or null event: `PAL_INVALID_ARGUMENT`.
+2. Context not initialised: `PAL_INVALID_STATE`.
+3. Empty queue: `PAL_NO_EVENT`, event not written.
+
+### Known Simplifications
+
+When the window loses focus, SDL releases every held key before it reports the
+focus loss, and these releases look like real ones. They are reported as
+ordinary button releases, so a button held while switching windows reports a
+release the user did not make.
+
+### Tests
+
+`tests/pal_input_desktop_test.c` holds the contract tests. It compiles
+`desktop_input.c` directly, without the entry point, links SDL and runs through
+CTest as `pal-input-desktop`. Events are built by hand and passed to
+`desktop_input_handle_event()`, so no window or video driver is needed. Window
+scaling is checked with a software renderer on an off-screen surface. Pumping
+and quit are checked by pushing events through SDL's event subsystem.
+
 ## Matrix
 
 `desktop_matrix.c` implements `PalMatrix` as an in-memory simulated matrix. It
