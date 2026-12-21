@@ -9,7 +9,99 @@ The desktop platform runs the simulator on a host machine. Its PAL
 implementations live in `src/platforms/desktop/`, one translation unit per
 service, named after the service it implements. SDL is used only by services
 that need host windowing, input, timing or file system operations that standard
-C cannot express; the matrix needs none of them.
+C cannot express; the matrix and display need none of them.
+
+## Display
+
+`desktop_display.c` implements `PalDisplay` by drawing into a framebuffer held
+in the platform-owned `DesktopDisplay` context. The contract allows a backend
+to use a framebuffer internally, so App and UI still allocate none.
+Presentation is left to the entry point: after `app_render()` returns it reads
+the buffer through `desktop_display_pixels()` and composites it with the virtual
+panel. The service itself does not call SDL, so its tests need neither a window
+nor a video driver.
+
+### Dimensions and Pixel Format
+
+| Value | Choice |
+| --- | --- |
+| `DESKTOP_DISPLAY_WIDTH` | 320 logical pixels |
+| `DESKTOP_DISPLAY_HEIGHT` | 240 logical pixels |
+| Framebuffer | Row-major `PalColor`, stride `DESKTOP_DISPLAY_WIDTH` |
+
+The hardware panel has not been chosen yet, so 320×240 is a placeholder. It is
+a common landscape resolution for small SPI TFT controllers. When the
+hardware panel is chosen, only these two constants change. The values are
+fixed so the framebuffer is sized at compile time without heap allocation.
+Window scaling never changes them.
+
+Pixels are stored as numeric RGB565 values in host byte order, the layout of
+`SDL_PIXELFORMAT_RGB565`, so the entry point can upload the buffer to a texture
+without converting it. `desktop_display_init()` clears it to black. The contract
+leaves initial contents unspecified, and a known value keeps tests and the
+first simulator frame deterministic.
+
+### Lines
+
+The contract requires Bresenham rasterization but leaves the tie rule open.
+For a line spanning `major` steps along its longer axis and `minor` along the
+other, step `i` moves one pixel along the major axis and
+`round(i * minor / major)` along the minor one, with halves rounded away from
+the start point. This matches incremental Bresenham with that tie rule. When
+`|dx| == |dy|`, x is the major axis.
+
+The offset is computed in closed form rather than by carrying an error term
+from the start point, so drawing begins at the first step whose major
+coordinate is on screen. The loop therefore runs at most `width` or `height`
+times, even for lines spanning the whole `int32_t` range. Visible pixels are
+the same as for the unclipped line. Steps whose minor coordinate is off screen
+are skipped individually. Endpoint differences are taken in `int64_t` and the
+offset product in `uint64_t`, which are exact for every `int32_t` endpoint.
+
+Because of the tie rule, swapping a line's endpoints can move pixels at exact
+ties. The contract does not require symmetric lines, and UI draws each line in
+one direction.
+
+### Text
+
+Validation covers the whole descriptor and the whole run before any pixel
+changes. Cells entirely left of the display are skipped arithmetically and the
+loop stops at the right edge, so drawing work is bounded by the visible cells.
+Checking that every byte is in range is still proportional to `length`. The
+glyph table size is computed in `uint64_t`, because 95 glyphs of the largest
+cell need more than `UINT32_MAX` bytes.
+
+### Validation Order
+
+Every callback checks, in order:
+
+1. Null context: `PAL_INVALID_ARGUMENT`.
+2. Context not initialised: `PAL_INVALID_STATE`.
+3. Arguments, as listed below. `fill_rect` and `draw_line` take no argument
+   that can be invalid.
+
+`draw_text` then checks the font descriptor, then whether the run is empty
+(`PAL_OK`), then the text pointer, then every byte. `write_pixels` then accepts
+any zero-area rectangle, then checks the pixel pointer, the stride and the
+required pixel count. Clipping happens only after validation succeeds, so a
+rejected call never changes a pixel.
+
+### Failure Effect
+
+Drawing into memory cannot fail after validation, so this backend never
+returns `PAL_IO_ERROR`. UI's redraw-after-failure path cannot be reached through
+the desktop display and must be exercised by a substituted PAL implementation
+in tests.
+
+### Tests
+
+`tests/pal_display_desktop_test.c` holds the contract tests. It compiles
+`desktop_display.c` directly, without the entry point or SDL, and runs through
+CTest as `pal-display-desktop`. Every check compares the whole framebuffer with
+an expected frame, so a call that changes a pixel outside its coverage fails.
+Lines are checked against a reference that walks every step with Bresenham's
+incremental error term. Clipped lines are checked against that reference for
+the unclipped line.
 
 ## Matrix
 
