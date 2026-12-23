@@ -1,0 +1,15 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5e850251-48d1-474c-97c5-9218d0024fc3")
+	(paper "A4")
+	(title_block
+		(title "STM32F401CCU6")
+		(date "2026-11-14")
+		(company "KN HARDWIRE")
+		(comment 1 "ZOFIA STACHOŃ")
+		(comment 2 "Author:")
+	)
+	(lib_symbols)
+)
