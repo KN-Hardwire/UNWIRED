@@ -20,7 +20,6 @@ const uint8_t short_test_ports_y[] = {0, 1, 2, 4};
 uint32_t passed = 0;
 uint32_t failed = 0;
 
-
 void matrix_init(void) {
     const uint8_t pins[] = {PIN_RST, PIN_DAT, PIN_CS, PIN_STB};
     for (uint8_t index = 0; index < count_of(pins); ++index) {
@@ -70,13 +69,15 @@ void assert_switch(const char* description, bool actual, bool expected) {
 }
 
 void short_test_pins_init(void) {
-    for (uint8_t index_x = 0; index_x < count_of(short_test_pins_x); ++index_x) {
+    for (uint8_t index_x = 0; index_x < count_of(short_test_pins_x);
+         ++index_x) {
         gpio_init(short_test_pins_x[index_x]);
         gpio_set_dir(short_test_pins_x[index_x], GPIO_OUT);
         gpio_put(short_test_pins_x[index_x], 0);
     }
 
-    for (uint8_t index_y = 0; index_y < count_of(short_test_pins_y); ++index_y) {
+    for (uint8_t index_y = 0; index_y < count_of(short_test_pins_y);
+         ++index_y) {
         gpio_init(short_test_pins_y[index_y]);
         gpio_set_dir(short_test_pins_y[index_y], GPIO_IN);
         gpio_pull_down(short_test_pins_y[index_y]);
@@ -84,11 +85,13 @@ void short_test_pins_init(void) {
 }
 
 void short_test_run(void) {
-    for (uint8_t index_y = 0; index_y < count_of(short_test_pins_y); ++index_y) {
+    for (uint8_t index_y = 0; index_y < count_of(short_test_pins_y);
+         ++index_y) {
         uint8_t pin_y  = short_test_pins_y[index_y];
         uint8_t port_y = short_test_ports_y[index_y];
 
-        for (uint8_t index_x = 0; index_x < count_of(short_test_pins_x); ++index_x) {
+        for (uint8_t index_x = 0; index_x < count_of(short_test_pins_x);
+             ++index_x) {
             uint8_t pin_x  = short_test_pins_x[index_x];
             uint8_t port_x = short_test_ports_x[index_x];
 
@@ -111,8 +114,7 @@ void short_test_run(void) {
     }
 }
 
-void print_summary(void)
-{
+void print_summary(void) {
     printf("Test done. Passed:%d Failed:%d\n", passed, failed);
     passed = 0;
     failed = 0;
@@ -129,7 +131,5 @@ int main() {
         print_summary();
 
         sleep_ms(RESTART_TEST_MS);
-
-
     }
 }
