@@ -12,29 +12,215 @@
 		(comment 2 "Author:")
 	)
 	(lib_symbols)
-	(no_connect
-		(at 168.91 81.28)
-		(uuid "0c3d6365-c8c6-4810-a9fc-72054fed2f40")
+	(wire
+		(pts
+			(xy 127 83.82) (xy 168.91 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "059a20bc-be03-4853-866d-2c6fca3faad8")
 	)
-	(no_connect
-		(at 168.91 76.2)
-		(uuid "25920f87-2e72-48a9-a8de-46f878fa02f6")
+	(wire
+		(pts
+			(xy 127 63.5) (xy 168.91 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06727530-05be-4c19-b0a2-c3ad6dae6396")
 	)
-	(no_connect
-		(at 168.91 71.12)
-		(uuid "5da244d6-99ce-4213-b3e2-3faaa7e2076d")
+	(wire
+		(pts
+			(xy 127 97.79) (xy 168.91 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10c14931-559b-4cf5-a7f3-f29cce24f4ec")
 	)
-	(no_connect
-		(at 168.91 91.44)
-		(uuid "6ff6c1df-ffa9-4f96-be9f-fa92ed35090d")
+	(wire
+		(pts
+			(xy 127 102.87) (xy 168.91 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16ec0d6c-9d70-4e30-81ad-ec3a04160634")
 	)
-	(no_connect
-		(at 168.91 86.36)
-		(uuid "b0293354-7c3d-450a-9acc-2e8929c71101")
+	(wire
+		(pts
+			(xy 127 114.3) (xy 168.91 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f25f490-7d15-4ddc-adf0-572ffdaa0c9c")
 	)
-	(no_connect
-		(at 168.91 96.52)
-		(uuid "df5c8a5d-d6af-4121-b85c-5c20de44ddd8")
+	(wire
+		(pts
+			(xy 127 92.71) (xy 168.91 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dbbd0f8-c332-404e-93c3-c75a6a8ae052")
+	)
+	(wire
+		(pts
+			(xy 127 78.74) (xy 168.91 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36818f76-ef6d-44e9-a3cf-3d3f4ba3bd1c")
+	)
+	(wire
+		(pts
+			(xy 127 60.96) (xy 168.91 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69faa6bf-68f8-4d4c-91ed-536d8579363e")
+	)
+	(wire
+		(pts
+			(xy 127 116.84) (xy 168.91 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80672783-3787-40ce-a311-3e23516d849e")
+	)
+	(wire
+		(pts
+			(xy 127 71.12) (xy 168.91 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bcc3804-682f-4aab-9db0-e1de86a596a2")
+	)
+	(wire
+		(pts
+			(xy 127 55.88) (xy 168.91 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9211d5f6-d5df-4a11-9cbd-b675a1a1954a")
+	)
+	(wire
+		(pts
+			(xy 127 105.41) (xy 168.91 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92f16313-9d70-4d52-b00c-3a2c29c1e055")
+	)
+	(wire
+		(pts
+			(xy 127 81.28) (xy 168.91 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac10802c-f8a4-4e6e-b822-155369725554")
+	)
+	(wire
+		(pts
+			(xy 127 53.34) (xy 168.91 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac9e4c81-f592-4410-b6fe-a5727288c475")
+	)
+	(wire
+		(pts
+			(xy 127 100.33) (xy 168.91 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6836807-4a7f-4c67-8764-62f11bf222c8")
+	)
+	(wire
+		(pts
+			(xy 127 68.58) (xy 168.91 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba8dfa90-7fe2-4641-968f-af3ecf14a25e")
+	)
+	(wire
+		(pts
+			(xy 127 66.04) (xy 168.91 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf0bc36a-8d0e-4219-abb1-36eaee1d5f9b")
+	)
+	(wire
+		(pts
+			(xy 127 73.66) (xy 168.91 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c72d5346-b481-4a5b-a26a-1570587f3677")
+	)
+	(wire
+		(pts
+			(xy 127 95.25) (xy 168.91 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ced2f07f-426c-4d24-8ac2-b8890e712897")
+	)
+	(wire
+		(pts
+			(xy 127 111.76) (xy 168.91 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e42c9f64-ce53-4715-ba45-0f6d63697690")
+	)
+	(wire
+		(pts
+			(xy 127 86.36) (xy 168.91 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7f0bca3-d9e6-4b13-a224-6d5cb6a906ce")
 	)
 	(sheet
 		(at 168.91 38.1)
@@ -74,28 +260,8 @@
 				(justify left top)
 			)
 		)
-		(pin "INT_KEYBOARD" input
-			(at 168.91 71.12 180)
-			(uuid "2248b44f-16cb-4500-a0e3-e8d130f6a2df")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "RST_KEYBOARD" input
-			(at 168.91 76.2 180)
-			(uuid "24251fd5-f8ea-4c97-ad03-30fbd94c341f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "SPI.CS1" input
-			(at 168.91 81.28 180)
+			(at 168.91 78.74 180)
 			(uuid "65f06f4d-5e78-4f7e-a837-9429fb18308e")
 			(effects
 				(font
@@ -105,7 +271,7 @@
 			)
 		)
 		(pin "SPI.MISO" input
-			(at 168.91 86.36 180)
+			(at 168.91 81.28 180)
 			(uuid "25b8ee05-1183-43f6-8ee0-2352aeffb599")
 			(effects
 				(font
@@ -115,7 +281,7 @@
 			)
 		)
 		(pin "SPI.MOSI" input
-			(at 168.91 91.44 180)
+			(at 168.91 83.82 180)
 			(uuid "555940c5-5b7f-4534-ad9a-5f0eeff040f2")
 			(effects
 				(font
@@ -125,8 +291,178 @@
 			)
 		)
 		(pin "SPI.SCK" input
-			(at 168.91 96.52 180)
+			(at 168.91 86.36 180)
 			(uuid "b2bf5cf7-63e1-4326-be78-a0cd8c43a671")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_DC" input
+			(at 168.91 53.34 180)
+			(uuid "d4180257-cdc8-4e15-b9ba-1de90d1909a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_RST" input
+			(at 168.91 55.88 180)
+			(uuid "ae774450-7de7-40d9-9157-0e7d5fc052f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "POT1" input
+			(at 168.91 60.96 180)
+			(uuid "e4df62bc-3bb6-4792-8ce5-cc4709d664ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "POT2" input
+			(at 168.91 63.5 180)
+			(uuid "f8aece4a-29de-4749-a81c-e41816337d27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "POT3" input
+			(at 168.91 66.04 180)
+			(uuid "5671ea2f-4dce-4b20-9b91-f55e52cd03a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "POT4" input
+			(at 168.91 68.58 180)
+			(uuid "fee03c94-ad48-4344-b8fc-6cf0a3487107")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "POT5" input
+			(at 168.91 71.12 180)
+			(uuid "5afbed00-39f4-4a31-80f0-aac7ee3298f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "POT6" input
+			(at 168.91 73.66 180)
+			(uuid "9f773ee3-081f-496b-bb8a-e93203905a4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SW1" input
+			(at 168.91 92.71 180)
+			(uuid "36dd0ec3-99a3-4abe-b312-27847ee2d7fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SW2" input
+			(at 168.91 95.25 180)
+			(uuid "943e6e2c-b8a8-4eca-9684-4dc93fcbbb27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SW3" input
+			(at 168.91 97.79 180)
+			(uuid "8a77f1e4-411d-4b03-a337-ed3668f059f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SW4" input
+			(at 168.91 100.33 180)
+			(uuid "2485b44d-030e-4719-b6fe-e287763cde78")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SW5" input
+			(at 168.91 102.87 180)
+			(uuid "ba0c76e8-2543-4984-97ce-2ca40d3e5f15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SW6" input
+			(at 168.91 105.41 180)
+			(uuid "d0f4fc12-0838-42af-a35f-f1c22a77a8fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TOUCH_INT" input
+			(at 168.91 111.76 180)
+			(uuid "b83aff23-781a-447c-a6b0-01a2fadde045")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TOUCH_SCL" input
+			(at 168.91 114.3 180)
+			(uuid "5d300a78-3119-48b5-8e15-87d316ecc07c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TOUCH_SDA" input
+			(at 168.91 116.84 180)
+			(uuid "23aa8713-0042-4db2-8215-dffdd0782d79")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -136,8 +472,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8"
-					(page "2")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52"
+					(page "3")
 				)
 			)
 		)
@@ -180,10 +516,220 @@
 				(justify left top)
 			)
 		)
+		(pin "LCD_RST" output
+			(at 127 55.88 0)
+			(uuid "c8fe5ca5-be73-44c0-ad74-e26dbc15443e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POT1" output
+			(at 127 60.96 0)
+			(uuid "2611c41f-6387-4277-b800-1c9c64202094")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POT2" output
+			(at 127 63.5 0)
+			(uuid "54874a90-d11e-404d-885f-adcbed15da5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POT3" output
+			(at 127 66.04 0)
+			(uuid "af25d665-5a97-4092-a29a-be8942626735")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POT4" output
+			(at 127 68.58 0)
+			(uuid "93230fb3-e1bd-4ea4-b592-52946c4dd558")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POT5" output
+			(at 127 71.12 0)
+			(uuid "f7ce13f1-7162-4f2e-92c2-b78b818559ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POT6" output
+			(at 127 73.66 0)
+			(uuid "d106a810-1be0-431b-ab4a-147ccfe7e9f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI.CS1" output
+			(at 127 78.74 0)
+			(uuid "aaeb800b-df3d-41f3-9bf6-088992ca7afa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI.MISO" output
+			(at 127 81.28 0)
+			(uuid "21644f5f-3f9a-4a14-a71b-756ba3e6c3c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI.MOSI" output
+			(at 127 83.82 0)
+			(uuid "2017c177-6e8d-4cca-9d85-bc3884e0b6a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI.SCK" output
+			(at 127 86.36 0)
+			(uuid "e3ab7cd8-1c2b-403c-80ad-9eab7b189210")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW1" output
+			(at 127 92.71 0)
+			(uuid "7586fdff-ce34-42c6-8ef0-3769b5ecc3b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW2" output
+			(at 127 95.25 0)
+			(uuid "49e27ffd-0792-42ef-979b-5f29ce82ce70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW3" output
+			(at 127 97.79 0)
+			(uuid "7df6dcd9-4e7d-4ec3-913c-28788c84f5ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW4" output
+			(at 127 100.33 0)
+			(uuid "09ee144c-b900-4eb5-bd85-8c6567cb1630")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW5" output
+			(at 127 102.87 0)
+			(uuid "df5c373d-cd0c-458e-be4f-81859cb4ee20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW6" output
+			(at 127 105.41 0)
+			(uuid "d770f923-471c-4e0e-b384-c5affab67ca6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TOUCH_INT" output
+			(at 127 111.76 0)
+			(uuid "40c2a4b0-3ecb-4d25-86fa-a17ac9df2002")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TOUCH_SCL" output
+			(at 127 114.3 0)
+			(uuid "c9afceb0-8442-4633-bac9-31ab74ca435c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TOUCH_SDA" output
+			(at 127 116.84 0)
+			(uuid "72f1fec6-cd7b-45f6-b755-4e5c06d3bbc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_DC" input
+			(at 127 53.34 0)
+			(uuid "c6a75b35-3f5d-4fe3-9734-7fe12be3886e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8"
-					(page "3")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52"
+					(page "2")
 				)
 			)
 		)

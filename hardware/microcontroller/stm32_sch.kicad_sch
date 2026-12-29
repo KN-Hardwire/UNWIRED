@@ -1907,6 +1907,289 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Crystal_GND24"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at 3.175 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Crystal_GND24"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Four pin crystal, GND on pins 2 and 4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+				(at 0 -12.7 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27) (xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(hide yes)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:FerriteBead"
 			(pin_numbers
 				(hide yes)
@@ -4110,196 +4393,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPDT"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_SPDT"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Switch, single pole double throw"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_SPDT_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.651 0.254) (xy 1.651 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 -2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_SPDT_1_1"
-				(rectangle
-					(start -3.175 3.81)
-					(end 3.175 -3.81)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+12V"
 			(power global)
 			(pin_numbers
@@ -5558,6 +5651,12 @@
 		(uuid "38c3e1d4-31ef-48c5-bf7d-d096c40b61f2")
 	)
 	(junction
+		(at 124.46 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43933c16-05ef-4c69-9dfb-937d28d3b4e7")
+	)
+	(junction
 		(at 33.02 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5768,8 +5867,8 @@
 		(uuid "f8c8592b-ee77-476a-9992-deb7f5403a71")
 	)
 	(no_connect
-		(at 170.18 78.74)
-		(uuid "0a5c0ca3-8de3-4e1e-a868-9651d84e1e73")
+		(at 170.18 93.98)
+		(uuid "34bb9160-1351-4b7f-9b16-99a467bdcd0b")
 	)
 	(no_connect
 		(at 139.7 78.74)
@@ -5782,6 +5881,16 @@
 	(no_connect
 		(at 50.8 135.89)
 		(uuid "d0e48907-c8d7-4e9b-9f7f-372b8c6dd954")
+	)
+	(wire
+		(pts
+			(xy 138.43 109.22) (xy 139.7 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0146eea2-f9c8-4359-8a83-fd6e22b0508a")
 	)
 	(wire
 		(pts
@@ -5825,16 +5934,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 60.96) (xy 127 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "045203f4-e20d-4f79-8774-0606844763f7")
-	)
-	(wire
-		(pts
 			(xy 53.34 57.15) (xy 73.66 57.15)
 		)
 		(stroke
@@ -5842,16 +5941,6 @@
 			(type default)
 		)
 		(uuid "084cb394-4b32-44be-a2ea-3014b4663b90")
-	)
-	(wire
-		(pts
-			(xy 170.18 81.28) (xy 172.72 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08511080-aab5-4738-99a1-d0fbbae5a1bd")
 	)
 	(wire
 		(pts
@@ -5912,6 +6001,16 @@
 			(type default)
 		)
 		(uuid "0fd0547e-9f9f-4724-aa0b-20f903b82e5d")
+	)
+	(wire
+		(pts
+			(xy 212.09 149.86) (xy 220.98 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ff59d29-6da8-42c6-b8c0-bea5bcd1b426")
 	)
 	(wire
 		(pts
@@ -6155,26 +6254,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 58.42) (xy 172.72 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3101d914-62a1-4144-a4f5-dd1261acfdcb")
-	)
-	(wire
-		(pts
-			(xy 138.43 101.6) (xy 139.7 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31538d9f-4ead-4897-a503-c901000a4b8f")
-	)
-	(wire
-		(pts
 			(xy 170.18 83.82) (xy 172.72 83.82)
 		)
 		(stroke
@@ -6192,26 +6271,6 @@
 			(type default)
 		)
 		(uuid "39dfc79d-91a5-42e1-b859-01bbf63de636")
-	)
-	(wire
-		(pts
-			(xy 137.16 104.14) (xy 139.7 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b64e00c-d9cf-4c5b-9a09-37eed227fd35")
-	)
-	(wire
-		(pts
-			(xy 123.19 64.77) (xy 123.19 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ddd6010-630d-4ac8-a10d-784a23956a1c")
 	)
 	(wire
 		(pts
@@ -6242,16 +6301,6 @@
 			(type default)
 		)
 		(uuid "41a71918-5995-4c56-8a01-9b64f6ad7c50")
-	)
-	(wire
-		(pts
-			(xy 109.22 67.31) (xy 109.22 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "440a99fb-1dfe-48ca-92a4-98d5cd5be887")
 	)
 	(wire
 		(pts
@@ -6295,16 +6344,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 76.2) (xy 172.72 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48ef9b37-1064-41dd-bb20-f1493a9e858a")
-	)
-	(wire
-		(pts
 			(xy 231.14 43.18) (xy 232.41 43.18)
 		)
 		(stroke
@@ -6322,6 +6361,16 @@
 			(type default)
 		)
 		(uuid "5011fcd2-2fb5-4aa1-96a9-72301ca5e449")
+	)
+	(wire
+		(pts
+			(xy 138.43 101.6) (xy 139.7 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5079dd5a-e85a-4fab-a342-1c7725825007")
 	)
 	(wire
 		(pts
@@ -6375,6 +6424,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 60.96) (xy 139.7 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54c9a854-c872-4855-b7da-9ee3c1f9e6bd")
+	)
+	(wire
+		(pts
 			(xy 92.71 179.07) (xy 92.71 176.53)
 		)
 		(stroke
@@ -6382,6 +6441,26 @@
 			(type default)
 		)
 		(uuid "55aa268d-66ca-4c51-85e4-97e24f30e34d")
+	)
+	(wire
+		(pts
+			(xy 138.43 111.76) (xy 139.7 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56c422b6-d94c-47d8-8fad-8c893627deb8")
+	)
+	(wire
+		(pts
+			(xy 170.18 76.2) (xy 172.72 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5715462d-8583-44a0-9283-26c7b92de364")
 	)
 	(wire
 		(pts
@@ -6455,6 +6534,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 55.88) (xy 171.45 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bd74fe1-0b74-4717-8850-8448994353f7")
+	)
+	(wire
+		(pts
 			(xy 52.07 101.6) (xy 58.42 101.6)
 		)
 		(stroke
@@ -6495,16 +6584,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 142.24) (xy 222.25 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65878880-4ce7-4fc2-a5f9-20bb191a2be6")
-	)
-	(wire
-		(pts
 			(xy 157.48 44.45) (xy 154.94 44.45)
 		)
 		(stroke
@@ -6515,16 +6594,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 63.5) (xy 172.72 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "690b8e40-7b1a-48ca-8a41-dc63967ec9b8")
-	)
-	(wire
-		(pts
 			(xy 124.46 93.98) (xy 121.92 93.98)
 		)
 		(stroke
@@ -6532,6 +6601,16 @@
 			(type default)
 		)
 		(uuid "695859e6-973b-4bc0-a1fd-6896c77eb50d")
+	)
+	(wire
+		(pts
+			(xy 138.43 106.68) (xy 139.7 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a0334a0-e75f-44bd-9596-9cc1833d610c")
 	)
 	(wire
 		(pts
@@ -6575,13 +6654,13 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 121.92) (xy 139.7 121.92)
+			(xy 226.06 142.24) (xy 222.25 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6e414121-729e-469b-857c-45b4fedc2e48")
+		(uuid "6eedccee-3ef9-4b3e-bb56-860736856ef6")
 	)
 	(wire
 		(pts
@@ -6605,6 +6684,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 81.28) (xy 172.72 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fb3050d-afcc-468e-9768-806feafc6f1b")
+	)
+	(wire
+		(pts
 			(xy 48.26 176.53) (xy 58.42 176.53)
 		)
 		(stroke
@@ -6612,16 +6701,6 @@
 			(type default)
 		)
 		(uuid "70c70582-86e0-49ff-ac4a-d070d8bb8f75")
-	)
-	(wire
-		(pts
-			(xy 138.43 114.3) (xy 139.7 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7240b6d3-0df3-48a6-b405-5ddea5c27891")
 	)
 	(wire
 		(pts
@@ -6652,16 +6731,6 @@
 			(type default)
 		)
 		(uuid "7756b130-2f7c-4713-9c02-4ba92303d37a")
-	)
-	(wire
-		(pts
-			(xy 138.43 99.06) (xy 139.7 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77b40c85-84e9-456e-b6e2-a0b82e1e4bad")
 	)
 	(wire
 		(pts
@@ -6885,6 +6954,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 63.5) (xy 171.45 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a9c35d2-459b-4e2c-9826-c8908beaeb65")
+	)
+	(wire
+		(pts
 			(xy 52.07 107.95) (xy 52.07 101.6)
 		)
 		(stroke
@@ -6915,7 +6994,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 62.23) (xy 109.22 62.23)
+			(xy 110.49 62.23) (xy 111.76 62.23)
 		)
 		(stroke
 			(width 0)
@@ -6932,16 +7011,6 @@
 			(type default)
 		)
 		(uuid "93cf8d3a-106a-4e6a-a0ef-35217f7981a7")
-	)
-	(wire
-		(pts
-			(xy 170.18 55.88) (xy 172.72 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93fa924a-bbb5-4ac4-a8f2-861113e23579")
 	)
 	(wire
 		(pts
@@ -6972,6 +7041,16 @@
 			(type default)
 		)
 		(uuid "9535eeff-83fa-4924-9efd-4c081a605280")
+	)
+	(wire
+		(pts
+			(xy 138.43 114.3) (xy 139.7 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "960828f4-3e7a-4e24-860e-185fc75bf519")
 	)
 	(wire
 		(pts
@@ -7025,16 +7104,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 60.96) (xy 139.7 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bd40be9-7049-4037-be7e-e5dc8c4842cf")
-	)
-	(wire
-		(pts
 			(xy 81.28 176.53) (xy 81.28 179.07)
 		)
 		(stroke
@@ -7075,16 +7144,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 109.22) (xy 139.7 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a076d24d-0235-4313-92b0-abbb7a2db101")
-	)
-	(wire
-		(pts
 			(xy 118.11 176.53) (xy 105.41 176.53)
 		)
 		(stroke
@@ -7092,16 +7151,6 @@
 			(type default)
 		)
 		(uuid "a1766725-b96d-4494-8fc4-5df6b1aa0450")
-	)
-	(wire
-		(pts
-			(xy 119.38 64.77) (xy 123.19 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2d7e57a-6df1-4dba-a649-38aeaaa8f9ab")
 	)
 	(wire
 		(pts
@@ -7135,6 +7184,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 71.12) (xy 124.46 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a809d2e4-a278-4969-8e92-cf8caac3b705")
+	)
+	(wire
+		(pts
 			(xy 157.48 44.45) (xy 157.48 48.26)
 		)
 		(stroke
@@ -7142,6 +7201,16 @@
 			(type default)
 		)
 		(uuid "a8b66317-90b2-473c-b82e-b26a926553f6")
+	)
+	(wire
+		(pts
+			(xy 138.43 104.14) (xy 139.7 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8ddc7c4-6edd-4e4b-9d8c-0035af3d4da3")
 	)
 	(wire
 		(pts
@@ -7235,6 +7304,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 121.92) (xy 139.7 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adc2df58-0166-4a87-a6a3-1d0d5e00309c")
+	)
+	(wire
+		(pts
 			(xy 53.34 54.61) (xy 53.34 57.15)
 		)
 		(stroke
@@ -7252,16 +7331,6 @@
 			(type default)
 		)
 		(uuid "af2d4ba9-f687-4899-839f-1dd572187d7d")
-	)
-	(wire
-		(pts
-			(xy 137.16 129.54) (xy 137.16 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afe6a9f1-7003-4a69-a1b6-f9894900136a")
 	)
 	(wire
 		(pts
@@ -7415,6 +7484,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 129.54) (xy 137.16 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4e6ef86-990d-4666-9f39-7c8cb94673f5")
+	)
+	(wire
+		(pts
 			(xy 152.4 39.37) (xy 152.4 44.45)
 		)
 		(stroke
@@ -7475,16 +7554,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 106.68) (xy 139.7 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9706b11-f9a2-4afd-b5e6-01596d00230d")
-	)
-	(wire
-		(pts
 			(xy 245.11 50.8) (xy 247.65 50.8)
 		)
 		(stroke
@@ -7512,6 +7581,16 @@
 			(type default)
 		)
 		(uuid "cb46aa90-aba3-43e2-a89a-d0cfe618d7f1")
+	)
+	(wire
+		(pts
+			(xy 124.46 62.23) (xy 124.46 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb7c88b6-7fd2-4719-8bfa-019d92adc112")
 	)
 	(wire
 		(pts
@@ -7545,13 +7624,13 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 111.76) (xy 139.7 111.76)
+			(xy 222.25 157.48) (xy 226.06 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cdc182b3-72ab-4506-9fcd-34dd81c93632")
+		(uuid "cdbd6ff8-785d-46bd-97de-66da1409a068")
 	)
 	(wire
 		(pts
@@ -7615,26 +7694,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 157.48) (xy 222.25 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3b072a4-f02e-4545-8fee-a9858df4ab85")
-	)
-	(wire
-		(pts
-			(xy 170.18 60.96) (xy 172.72 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7d6f6f7-8e51-40cf-9d8f-335768033a10")
-	)
-	(wire
-		(pts
 			(xy 245.11 142.24) (xy 245.11 149.86)
 		)
 		(stroke
@@ -7652,6 +7711,16 @@
 			(type default)
 		)
 		(uuid "da4d0f6a-cfa9-4552-9fff-06107f13964d")
+	)
+	(wire
+		(pts
+			(xy 121.92 62.23) (xy 139.7 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc21e8fa-1c70-490c-8386-b1d246705058")
 	)
 	(wire
 		(pts
@@ -7675,6 +7744,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 60.96) (xy 171.45 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfb8c757-2fe5-402f-b63b-e482a44a9fdd")
+	)
+	(wire
+		(pts
 			(xy 118.11 176.53) (xy 121.92 176.53)
 		)
 		(stroke
@@ -7695,6 +7774,26 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 146.05) (xy 226.06 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3fcb75e-cfb3-468e-9725-7231f96eb5ac")
+	)
+	(wire
+		(pts
+			(xy 226.06 153.67) (xy 226.06 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e416aa6d-618a-42b8-97c6-8478b1142bf4")
+	)
+	(wire
+		(pts
 			(xy 243.84 111.76) (xy 246.38 111.76)
 		)
 		(stroke
@@ -7712,6 +7811,16 @@
 			(type default)
 		)
 		(uuid "e6c8ce40-5eb5-40fd-96d3-e46f8e88db4b")
+	)
+	(wire
+		(pts
+			(xy 138.43 99.06) (xy 139.7 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7f0f745-da81-4f65-985e-f6a2d93df4e2")
 	)
 	(wire
 		(pts
@@ -7825,6 +7934,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 58.42) (xy 171.45 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3affc6f-3ea4-4885-9cbb-943d75527f95")
+	)
+	(wire
+		(pts
 			(xy 170.18 68.58) (xy 172.72 68.58)
 		)
 		(stroke
@@ -7832,16 +7951,6 @@
 			(type default)
 		)
 		(uuid "f3b73b39-4835-4b54-a006-c9d128445a66")
-	)
-	(wire
-		(pts
-			(xy 226.06 153.67) (xy 226.06 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3d0e03d-28f5-43fa-9e8f-a691ad0b6c8c")
 	)
 	(wire
 		(pts
@@ -7862,6 +7971,16 @@
 			(type default)
 		)
 		(uuid "f4e913fb-b9d0-46f9-bfc2-892ed101f0bf")
+	)
+	(wire
+		(pts
+			(xy 170.18 78.74) (xy 172.72 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f58d0af6-cc59-4d40-9adc-4c7db4cb33ef")
 	)
 	(wire
 		(pts
@@ -7892,16 +8011,6 @@
 			(type default)
 		)
 		(uuid "f928d4c4-98db-4497-9417-820c6c03bfa0")
-	)
-	(wire
-		(pts
-			(xy 226.06 146.05) (xy 226.06 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f93cfdc2-2d9e-4efb-8e03-63a724688807")
 	)
 	(wire
 		(pts
@@ -8253,38 +8362,49 @@
 		)
 		(uuid "fd952b95-fea9-4f75-835b-00b2a8f50a3c")
 	)
-	(hierarchical_label "POT5"
+	(hierarchical_label "SW4"
 		(shape input)
-		(at 138.43 88.9 180)
+		(at 138.43 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "0c87d942-3b1c-4051-9b79-2854b29669f5")
+		(uuid "00f5c2c0-587c-4141-a253-d8f1c4d1fb9a")
+	)
+	(hierarchical_label "SW3"
+		(shape input)
+		(at 138.43 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "05fdb5e4-41b3-46f4-bc8a-baa1f2184ef5")
+	)
+	(hierarchical_label "TOUCH_INT"
+		(shape input)
+		(at 172.72 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e40270b-a823-4e2b-9659-f66a93ae66f8")
 	)
 	(hierarchical_label "POT2"
 		(shape input)
-		(at 172.72 58.42 0)
+		(at 171.45 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "0f958b8e-e5aa-4617-8854-04e6a0a29e9e")
-	)
-	(hierarchical_label "LCD_RST"
-		(shape input)
-		(at 172.72 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "17394810-837e-402a-91c4-3a4a180e6a72")
+		(uuid "308becf9-d0ca-46cf-8ccf-26126dfe103a")
 	)
 	(hierarchical_label "SPI.MOSI"
 		(shape input)
@@ -8308,38 +8428,38 @@
 		)
 		(uuid "46854b47-dc88-4809-9e32-261bdade7faf")
 	)
-	(hierarchical_label "TOUCH_INT"
+	(hierarchical_label "POT4"
 		(shape input)
-		(at 172.72 81.28 0)
+		(at 171.45 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "4c272d79-1746-4144-97c3-7089e973ab7f")
+		(uuid "476858b4-14bd-456d-b134-81bf1b058592")
 	)
-	(hierarchical_label "SW5"
+	(hierarchical_label "LCD_DC"
 		(shape input)
-		(at 138.43 114.3 180)
+		(at 172.72 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "54a65b78-eace-4b9c-b5ce-6ce4b69f6487")
+		(uuid "4c7eb0b0-7b83-4b6b-a497-9bf4ac575ce4")
 	)
-	(hierarchical_label "SW1"
+	(hierarchical_label "LCD_RST"
 		(shape input)
-		(at 138.43 99.06 180)
+		(at 172.72 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "5e9f8fa4-7785-4ba1-b77c-1b4094263c70")
+		(uuid "4d287c55-ad16-493d-a0af-a715f38c150f")
 	)
 	(hierarchical_label "SPI.SCK"
 		(shape input)
@@ -8352,60 +8472,27 @@
 		)
 		(uuid "630fd115-69e9-4ebd-99e9-f4cd03f0b431")
 	)
-	(hierarchical_label "POT3"
+	(hierarchical_label "SW5"
 		(shape input)
-		(at 172.72 60.96 0)
+		(at 138.43 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "86650b82-1b94-4ac4-959f-66f49a09d8f1")
+	)
+	(hierarchical_label "POT1"
+		(shape input)
+		(at 171.45 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "75d96d92-8dd2-4fba-8464-33b3aa7d8feb")
-	)
-	(hierarchical_label "SW4"
-		(shape input)
-		(at 138.43 111.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8274504e-ad70-462f-8f21-0857ac2c6c9c")
-	)
-	(hierarchical_label "TOUCH_SCL"
-		(shape input)
-		(at 137.16 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "84f8266a-858b-4386-9a56-898b2236a5bd")
-	)
-	(hierarchical_label "SW3"
-		(shape input)
-		(at 138.43 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "861fd38f-a7a8-4861-9b5c-45325c0b2c11")
-	)
-	(hierarchical_label "POT6"
-		(shape input)
-		(at 138.43 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "982a7fa1-514a-407c-8e7e-ead7e5efb85a")
+		(uuid "8e51e8ca-ef5f-4b86-8c6d-bda85ffc482e")
 	)
 	(hierarchical_label "SPI.MISO"
 		(shape input)
@@ -8418,38 +8505,16 @@
 		)
 		(uuid "9b743815-6002-47dd-a78e-a50e1e67a006")
 	)
-	(hierarchical_label "SW2"
-		(shape input)
-		(at 138.43 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a274ddc2-a7d6-4502-9d37-dd3690ed8b07")
-	)
-	(hierarchical_label "POT1"
-		(shape input)
-		(at 172.72 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a479d7d0-0c88-4a3e-a5cc-13f360ff97b1")
-	)
 	(hierarchical_label "TOUCH_SDA"
 		(shape input)
-		(at 137.16 106.68 180)
+		(at 138.43 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "a55bc415-f694-4813-a7b8-a1ce0ab5c913")
+		(uuid "a0144fe9-5bf7-47f9-9c16-cbee16ccc000")
 	)
 	(hierarchical_label "SW6"
 		(shape input)
@@ -8460,18 +8525,73 @@
 			)
 			(justify right)
 		)
-		(uuid "c98acd25-942c-41b4-ac39-8c11ac952631")
+		(uuid "d4ffe2eb-e30d-4357-acd2-0db01e033ee5")
 	)
-	(hierarchical_label "POT4"
+	(hierarchical_label "TOUCH_SCL"
 		(shape input)
-		(at 172.72 63.5 0)
+		(at 138.43 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e936a394-38f7-4523-9fdb-bd5317bd803c")
+	)
+	(hierarchical_label "SW1"
+		(shape input)
+		(at 138.43 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ec5c7e14-587a-431a-b357-73984aaf929d")
+	)
+	(hierarchical_label "POT3"
+		(shape input)
+		(at 171.45 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "e07d0de5-4897-46dd-8d2e-f25cf2b67a45")
+		(uuid "f08331c6-6d07-475f-9129-aaa9c555f317")
+	)
+	(hierarchical_label "POT6"
+		(shape input)
+		(at 138.43 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f4cbd2ff-9a0d-4e46-ad34-5026ec8ea84d")
+	)
+	(hierarchical_label "SW2"
+		(shape input)
+		(at 138.43 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f58959d3-cb21-452d-8ba8-f0ed46371baf")
+	)
+	(hierarchical_label "POT5"
+		(shape input)
+		(at 138.43 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fd82959a-bf3a-4c45-87ed-91fc9e42acda")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8485,7 +8605,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "020f7364-f014-446f-beba-74b4fc57238a")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR07"
 			(at 228.6 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8544,14 +8664,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR08")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -8569,7 +8683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07daa7e7-6ec5-40b8-8ba2-d783eeb4c2f4")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR011"
 			(at 121.92 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8593,7 +8707,7 @@
 		(property "Footprint" ""
 			(at 121.92 95.25 0)
 			(hide yes)
-			(show_name no)
+			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -8628,14 +8742,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR036")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -8653,7 +8761,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09a5293a-d632-44c3-826b-0edc995b2d26")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR014"
 			(at 53.34 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8712,14 +8820,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR020")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -8736,7 +8838,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0edefc6d-0727-4e4f-a453-2559d9fee4f5")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR033"
 			(at 105.41 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -8795,14 +8897,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR015")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -8878,13 +8974,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "#PWR034")
 					(unit 1)
 				)
@@ -8903,7 +8993,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14698a38-8010-4b18-94ef-4090462c2078")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR042"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8962,14 +9052,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR012")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -8986,7 +9070,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14e43250-a0b1-4104-b1d2-ba1342ecf739")
-		(property "Reference" "C11"
+		(property "Reference" "C9"
 			(at 121.92 181.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9049,14 +9133,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C11")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -9074,7 +9152,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c28cb6b-4e78-40b2-ad7d-92496a62039a")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR038"
 			(at 233.68 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9134,14 +9212,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR028")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -9223,13 +9295,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "U1")
 					(unit 1)
 				)
@@ -9308,13 +9374,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "R1")
 					(unit 1)
 				)
@@ -9332,7 +9392,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20cef033-0f2a-40dd-a27a-130d3057b640")
-		(property "Reference" "C6"
+		(property "Reference" "C5"
 			(at 73.914 181.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9395,14 +9455,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C6")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -9419,7 +9473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20d944bb-4877-4449-9af5-43b85734df7f")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR02"
 			(at 105.41 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -9478,14 +9532,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR09")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -9502,7 +9550,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2496158e-baa0-4047-8f36-9b8579d0142c")
-		(property "Reference" "C13"
+		(property "Reference" "C18"
 			(at 126.238 49.022 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9565,14 +9613,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C13")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C13")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -9589,7 +9631,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "273af7aa-1d0f-44b2-b360-5eb9721cd245")
-		(property "Reference" "C8"
+		(property "Reference" "C6"
 			(at 85.09 181.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9652,14 +9694,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C8")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -9737,13 +9773,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "FB1")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "FB1")
 					(unit 1)
 				)
@@ -9762,7 +9792,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e24f63c-d7aa-4092-b873-ac76b20531e0")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR05"
 			(at 209.55 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9821,14 +9851,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR02")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -9906,13 +9930,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#FLG06")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "#FLG06")
 					(unit 1)
 				)
@@ -9921,7 +9939,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 68.58 0)
+		(at 124.46 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9931,8 +9949,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3053d50b-4a6a-44ef-8cb6-8f873c558798")
-		(property "Reference" "#PWR06"
-			(at 109.22 74.93 0)
+		(property "Reference" "#PWR012"
+			(at 124.46 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9943,7 +9961,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 73.66 0)
+			(at 124.46 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9954,7 +9972,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 68.58 0)
+			(at 124.46 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9965,7 +9983,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 68.58 0)
+			(at 124.46 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9976,7 +9994,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 68.58 0)
+			(at 124.46 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9991,14 +10009,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR06")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -10235,13 +10247,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "U3")
 					(unit 1)
 				)
@@ -10260,7 +10266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32094853-e9be-4ad0-b07c-0ac7f67b103a")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR08"
 			(at 247.65 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10319,14 +10325,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR031")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -10344,7 +10344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c3c09af-4f87-4c9b-b410-60298e847602")
-		(property "Reference" "C7"
+		(property "Reference" "C19"
 			(at 77.47 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10407,14 +10407,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C7")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -10432,7 +10426,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4198c4d3-3602-4868-aa95-f55b5a8c8101")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR036"
 			(at 242.57 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10492,14 +10486,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR014")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -10516,7 +10504,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4685ed7a-79f9-4612-a2b6-8a532eef5ade")
-		(property "Reference" "C12"
+		(property "Reference" "C10"
 			(at 136.144 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10579,14 +10567,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C12")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C12")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -10603,7 +10585,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "509acaa4-1063-4db0-b81e-30c3dc827637")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR016"
 			(at 66.04 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10662,14 +10644,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR018")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -10687,7 +10663,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50d1134e-9aae-47cf-b539-463ac8389fd0")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR010"
 			(at 154.94 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10746,14 +10722,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR07")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -10849,13 +10819,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "U2")
 					(unit 1)
 				)
@@ -10874,7 +10838,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54cd96e0-dda5-4db9-8e85-2caecc62fd60")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR045"
 			(at 73.66 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -10933,14 +10897,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR022")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -11019,13 +10977,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "R5")
 					(unit 1)
 				)
@@ -11104,13 +11056,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "R2")
 					(unit 1)
 				)
@@ -11128,7 +11074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6102609d-3a53-45f8-90db-f15d57047531")
-		(property "Reference" "C15"
+		(property "Reference" "C12"
 			(at 168.402 181.102 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11191,14 +11137,117 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C15")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C12")
 					(unit 1)
 				)
 			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C15")
+		)
+	)
+	(symbol
+		(lib_id "Device:Crystal_GND24")
+		(at 226.06 149.86 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "61f7d5bc-7538-46c0-b2bc-5c0a5bd00cc4")
+		(property "Reference" "Y3"
+			(at 231.902 150.876 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "25MHz"
+			(at 230.378 149.098 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+			(at 226.06 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Four pin crystal, GND on pins 2 and 4"
+			(at 226.06 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+			(at 213.36 149.86 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+			(at 210.82 149.86 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "8883a571-ef70-4306-b748-d63065c3e3e6")
+		)
+		(pin "2"
+			(uuid "13435036-51d5-428e-b26d-9c7e90aa59e7")
+		)
+		(pin "3"
+			(uuid "890335fb-5592-47b9-94e6-bace58367d93")
+		)
+		(pin "1"
+			(uuid "f4be1e22-93a6-4535-bd78-0b1971823218")
+		)
+		(instances
+			(project "stm32"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "Y3")
 					(unit 1)
 				)
 			)
@@ -11276,13 +11325,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#FLG05")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "#FLG05")
 					(unit 1)
 				)
@@ -11301,7 +11344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "640146cb-1f22-423e-b29a-280e2eed3330")
-		(property "Reference" "C18"
+		(property "Reference" "C15"
 			(at 251.46 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11362,14 +11405,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C18")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -11449,103 +11486,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 114.3 64.77 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "697925e1-94ce-479b-9271-a63e231af34a")
-		(property "Reference" "SW1"
-			(at 114.3 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_SPDT"
-			(at 114.3 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
-			(at 114.3 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 114.3 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "a02c19b5-c092-45ad-aeda-d719577be378")
-		)
-		(pin "1"
-			(uuid "6d3ea49a-0feb-4406-81da-f4e7ed581239")
-		)
-		(pin "2"
-			(uuid "75a342f1-6cb2-42cd-89cc-0ffda3039b1e")
-		)
-		(instances
-			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -11626,13 +11568,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "Y2")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "Y2")
 					(unit 1)
 				)
@@ -11651,7 +11587,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d74108c-1dc2-4cfd-91df-ae8567c8a634")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR09"
 			(at 260.35 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -11710,14 +11646,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR032")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -11735,7 +11665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "731c4302-402a-4a6d-9dfc-e32a46da1d97")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR040"
 			(at 233.68 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11795,14 +11725,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR026")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -11819,7 +11743,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79d11f1a-eb94-424c-8ceb-146d2d7d9ad1")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR015"
 			(at 73.66 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11878,14 +11802,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR05")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -11902,7 +11820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b4f86e4-94b0-457a-ae65-44fb516719b9")
-		(property "Reference" "C5"
+		(property "Reference" "C4"
 			(at 61.722 182.118 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11965,14 +11883,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C5")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -12051,13 +11963,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "#FLG03")
 					(unit 1)
 				)
@@ -12075,7 +11981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88d606c9-2d9d-40ef-8c02-b0c6ed3828e2")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR044"
 			(at 73.66 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -12134,14 +12040,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR019")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -12220,13 +12120,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C16")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "C16")
 					(unit 1)
 				)
@@ -12245,7 +12139,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "901ef920-4548-4dc0-a6e0-c284b4deef2f")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR050"
 			(at 251.46 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12304,14 +12198,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR030")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -12319,7 +12207,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 130.81 60.96 90)
+		(at 124.46 67.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12329,7 +12217,7 @@
 		(dnp no)
 		(uuid "91086376-adf3-4451-b2e2-8e9a1218e015")
 		(property "Reference" "R3"
-			(at 130.81 63.5 90)
+			(at 128.27 66.548 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12339,7 +12227,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 130.81 65.532 90)
+			(at 128.27 68.072 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12349,7 +12237,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 130.81 62.738 90)
+			(at 126.238 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12360,7 +12248,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 60.96 0)
+			(at 124.46 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12371,7 +12259,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 130.81 60.96 0)
+			(at 124.46 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12389,13 +12277,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "R3")
 					(unit 1)
 				)
@@ -12414,7 +12296,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "914356ea-37c1-4f90-9d98-f22cc1adc993")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR046"
 			(at 33.02 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12473,14 +12355,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR021")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -12571,13 +12447,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "J3")
 					(unit 1)
 				)
@@ -12595,7 +12465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ec75c31-7a29-49ea-a665-35efb1b4965e")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR032"
 			(at 27.94 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -12654,14 +12524,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR011")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -12782,13 +12646,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "J2")
 					(unit 1)
 				)
@@ -12806,7 +12664,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2601d17-b1d0-4b30-ae7f-9e7ccfe8b08f")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR03"
 			(at 133.35 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -12865,14 +12723,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR017")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -12889,7 +12741,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a47b2d29-c63c-4f7d-9866-07c5b60d41a5")
-		(property "Reference" "SW2"
+		(property "Reference" "SW7"
 			(at 114.554 48.514 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12952,14 +12804,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "SW2")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "SW7")
 					(unit 1)
 				)
 			)
@@ -13037,13 +12883,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "FB2")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "FB2")
 					(unit 1)
 				)
@@ -13062,7 +12902,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab02a517-72bb-4ca1-9295-851264a36a46")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR013"
 			(at 121.92 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13122,14 +12962,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR01")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -13146,7 +12980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac076fb7-ad53-4d4b-9bc8-cb132ed74416")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR017"
 			(at 35.56 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -13205,102 +13039,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Crystal")
-		(at 226.06 149.86 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "af3a15cf-10ed-4cb9-be0e-b4d27cfef480")
-		(property "Reference" "Y1"
-			(at 229.87 148.5899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "25MHz"
-			(at 229.87 151.1299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Crystal:Crystal_SMD_WE_CFPX-180-4Pin_3.2x2.5mm"
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Two pin crystal"
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6b81408f-0eaa-4044-99ab-a67bcbb10b63")
-		)
-		(pin "1"
-			(uuid "f844af89-d4ee-4027-b7c7-3e6340f3b435")
-		)
-		(instances
-			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "Y1")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "Y1")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -13318,7 +13058,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1b481ca-e2aa-4a7e-83af-a355e5f8e3f9")
-		(property "Reference" "C2"
+		(property "Reference" "C20"
 			(at 36.83 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13381,14 +13121,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C2")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -13406,7 +13140,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b498e8b2-124a-4264-83f6-4145d1238e9c")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR04"
 			(at 163.83 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -13466,14 +13200,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR035")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -13481,7 +13209,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 106.68 62.23 90)
+		(at 110.49 62.23 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13491,8 +13219,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b792f564-f0c3-4c43-aa7f-32b7d8de5b5b")
-		(property "Reference" "#PWR023"
-			(at 110.49 62.23 0)
+		(property "Reference" "#PWR043"
+			(at 114.3 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13503,7 +13231,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 102.87 62.2299 90)
+			(at 106.68 62.2299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13514,7 +13242,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 62.23 0)
+			(at 110.49 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13525,7 +13253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 62.23 0)
+			(at 110.49 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13536,7 +13264,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 106.68 62.23 0)
+			(at 110.49 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13551,14 +13279,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR023")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR023")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -13576,7 +13298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba3058a2-3b60-4f43-a604-aeb8625442e9")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR041"
 			(at 152.4 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13635,14 +13357,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR013")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -13659,7 +13375,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba6789f7-3513-4783-b05d-115bba94e844")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR01"
 			(at 27.94 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -13718,14 +13434,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR010")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -13803,13 +13513,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#FLG07")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "#FLG07")
 					(unit 1)
 				)
@@ -13827,7 +13531,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3d14d13-e120-485c-bae9-adc02f067138")
-		(property "Reference" "C3"
+		(property "Reference" "C2"
 			(at 41.402 182.118 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13890,14 +13594,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C3")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -13976,13 +13674,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "#FLG02")
 					(unit 1)
 				)
@@ -14001,7 +13693,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0ccd3ed-0e49-4ca6-a51d-a13a9720fc7a")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR037"
 			(at 233.68 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14061,14 +13753,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR029")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -14084,10 +13770,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d23ab386-fb5d-418e-a37c-34b6c9016b55")
-		(property "Reference" "C17"
-			(at 218.44 149.86 90)
+		(property "Reference" "C13"
+			(at 218.44 161.544 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14097,7 +13782,7 @@
 			)
 		)
 		(property "Value" "20pF"
-			(at 218.44 152.4 90)
+			(at 218.44 164.084 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14147,14 +13832,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C17")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -14171,7 +13850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d52f87f4-cda3-4eef-b61d-40063704171f")
-		(property "Reference" "C14"
+		(property "Reference" "C17"
 			(at 129.54 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14234,14 +13913,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C14")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C14")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -14258,7 +13931,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d85ceb6d-9034-455f-9288-633f908ba1fc")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR035"
 			(at 163.83 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -14317,14 +13990,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR033")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -14448,13 +14115,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "J1")
 					(unit 1)
 				)
@@ -14473,7 +14134,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc8611bf-df52-4436-b105-31709e150cb1")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR039"
 			(at 233.68 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14533,14 +14194,89 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR027")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR027")
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 116.84 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd5d74a8-2c65-48e9-a5fb-74e759e84f5c")
+		(property "Reference" "SW8"
+			(at 119.126 68.326 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 121.158 66.548 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+			(at 116.84 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 116.84 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e60c945b-25f6-4fa6-a9ea-c1c8b9b8d8d3")
+		)
+		(pin "2"
+			(uuid "96054fb1-e1b7-40ff-a924-6f0c0b00144e")
+		)
+		(instances
+			(project "stm32"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "SW8")
 					(unit 1)
 				)
 			)
@@ -14557,7 +14293,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e23b11f5-7433-453b-8ca3-84e5ab6fe5e6")
-		(property "Reference" "C10"
+		(property "Reference" "C8"
 			(at 109.22 181.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14620,14 +14356,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C10")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C10")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -14706,13 +14436,7 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
 					(reference "#FLG01")
 					(unit 1)
 				)
@@ -14731,7 +14455,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb46fc79-da0f-47ca-bc44-08fddfad6a87")
-		(property "Reference" "C19"
+		(property "Reference" "C14"
 			(at 251.46 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14792,14 +14516,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C19")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C19")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -14817,7 +14535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ebc69093-7f9d-490f-b40d-ca4d520f3658")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR06"
 			(at 242.57 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -14876,14 +14594,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "#PWR03")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -14900,7 +14612,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7d28778-08fb-43d9-a0a1-75bb496b9807")
-		(property "Reference" "C20"
+		(property "Reference" "C11"
 			(at 147.574 181.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14963,14 +14675,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C20")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C20")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -14987,7 +14693,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f99c852f-d5ef-43bd-9ca9-1ebf8c512d26")
-		(property "Reference" "C4"
+		(property "Reference" "C3"
 			(at 51.308 181.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15050,14 +14756,8 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C4")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -15074,7 +14774,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff01ef77-8cf4-4d8b-a2a9-1317514156c2")
-		(property "Reference" "C9"
+		(property "Reference" "C7"
 			(at 96.774 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15137,23 +14837,11 @@
 		)
 		(instances
 			(project "stm32"
-				(path "/79319ac7-1995-4a37-82b6-ffe1a5e6bac8/0bfee455-cf92-408e-9f43-ecba8f6e2265"
-					(reference "C9")
-					(unit 1)
-				)
-			)
-			(project "stm32_sch"
-				(path "/c1293316-4456-49e4-9e86-5a277c4149f6"
-					(reference "C9")
+				(path "/2dc7e809-ba62-4de4-b040-f7d35a4b8d52/0bfee455-cf92-408e-9f43-ecba8f6e2265"
+					(reference "C7")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )
